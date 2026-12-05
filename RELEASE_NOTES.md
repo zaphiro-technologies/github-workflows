@@ -1,6 +1,6 @@
 # GitHub Workflows Release Notes
 
-## 1.0.1-dev - 2026-11-14
+## 1.0.1-dev - 2026-12-05
 
 ### Features
 
@@ -14,9 +14,18 @@
 
 ### Dependencies
 
+- Bump dataaxiom/ghcr-cleanup-action from 1.2.2 to 1.3.0 (PR #381 by
+  @dependabot[bot])
+- Bump SonarSource/sonarqube-scan-action from 8.5.0 to 8.5.1 (PR #379 by
+  @dependabot[bot])
+- Bump reviewdog/action-actionlint from 1.83.0 to 1.84.1 (PR #376 by
+  @dependabot[bot])
+- Bump SonarSource/sonarqube-scan-action from 8.4.1 to 8.5.0 (PR #377 by
+  @dependabot[bot])
+- Bump actions/add-to-project from 2.0.0 to 2.0.1 (PR #375 by @dependabot[bot])
+- Bump docker/login-action from 4.7.0 to 4.8.0 (PR #373 by @dependabot[bot])
 - Bump reviewdog/action-actionlint from 1.81.1 to 1.83.0 (PR #374 by
   @dependabot[bot])
-- Bump docker/login-action from 4.7.0 to 4.8.0 (PR #373 by @dependabot[bot])
 - Bump DavidAnson/markdownlint-cli2-action from 24 to 25 (PR #368 by
   @dependabot[bot])
 - Bump SonarSource/sonarqube-scan-action from 8.3.0 to 8.4.1 (PR #369 by
