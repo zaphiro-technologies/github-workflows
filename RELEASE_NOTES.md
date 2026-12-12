@@ -1,6 +1,6 @@
 # GitHub Workflows Release Notes
 
-## 1.0.1-dev - 2026-12-05
+## 1.0.1-dev - 2026-12-12
 
 ### Features
 
@@ -14,32 +14,38 @@
 
 ### Dependencies
 
-- Bump dataaxiom/ghcr-cleanup-action from 1.2.2 to 1.3.0 (PR #381 by
-  @dependabot[bot])
+- Bump actions/setup-node from 7.1.0 to 7.2.0 (PR #383 by @dependabot\[bot\])
+- Bump reviewdog/action-actionlint from 1.84.1 to 1.85.0 (PR #382 by
+  @dependabot\[bot\])
+- Bump aws-actions/configure-aws-credentials from 6.3.0 to 6.3.2 (PR #380 by
+  @dependabot\[bot\])
 - Bump SonarSource/sonarqube-scan-action from 8.5.0 to 8.5.1 (PR #379 by
-  @dependabot[bot])
+  @dependabot\[bot\])
+- Bump dataaxiom/ghcr-cleanup-action from 1.2.2 to 1.3.0 (PR #381 by
+  @dependabot\[bot\])
 - Bump reviewdog/action-actionlint from 1.83.0 to 1.84.1 (PR #376 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump SonarSource/sonarqube-scan-action from 8.4.1 to 8.5.0 (PR #377 by
-  @dependabot[bot])
-- Bump actions/add-to-project from 2.0.0 to 2.0.1 (PR #375 by @dependabot[bot])
-- Bump docker/login-action from 4.7.0 to 4.8.0 (PR #373 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump actions/add-to-project from 2.0.0 to 2.0.1 (PR #375 by
+  @dependabot\[bot\])
+- Bump docker/login-action from 4.7.0 to 4.8.0 (PR #373 by @dependabot\[bot\])
 - Bump reviewdog/action-actionlint from 1.81.1 to 1.83.0 (PR #374 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump DavidAnson/markdownlint-cli2-action from 24 to 25 (PR #368 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump SonarSource/sonarqube-scan-action from 8.3.0 to 8.4.1 (PR #369 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump reviewdog/action-actionlint from 1.80.8 to 1.81.1 (PR #370 by
-  @dependabot[bot])
-- Bump actions/setup-python from 6 to 7 (PR #367 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump actions/setup-python from 6 to 7 (PR #367 by @dependabot\[bot\])
 - trivy: update to v0.76.1 across all workflows (PR #371 by @chicco785)
 - Bump reviewdog/action-actionlint from 1.80.3 to 1.80.8 (PR #361 by
-  @dependabot[bot])
-- Bump docker/login-action from 4.6.0 to 4.7.0 (PR #363 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump docker/login-action from 4.6.0 to 4.7.0 (PR #363 by @dependabot\[bot\])
 - Bump stefanzweifel/git-auto-commit-action from 7.2.0 to 7.2.1 (PR #362 by
-  @dependabot[bot])
-- Bump actions/setup-python from 7.0.0 to 7.1.0 (PR #364 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump actions/setup-python from 7.0.0 to 7.1.0 (PR #364 by @dependabot\[bot\])
 
 ## 1.0.0 - 2026-10-22
 
@@ -162,228 +168,238 @@
 ### Dependencies
 
 - Bump reviewdog/action-actionlint from 1.73.4 to 1.80.3 (PR #355 by
-  @dependabot[bot])
-- Bump actions/setup-node from 7.0.0 to 7.1.0 (PR #354 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump actions/setup-node from 7.0.0 to 7.1.0 (PR #354 by @dependabot\[bot\])
 - Bump SonarSource/sonarqube-scan-action from 8.2.2 to 8.3.0 (PR #351 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump SonarSource/sonarqube-scan-action from 8.2.1 to 8.2.2 (PR #345 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump aws-actions/configure-aws-credentials from 6.2.4 to 6.3.0 (PR #346 by
-  @dependabot[bot])
-- Bump apache/skywalking-eyes from 0.8.0 to 0.9.0 (PR #338 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump apache/skywalking-eyes from 0.8.0 to 0.9.0 (PR #338 by
+  @dependabot\[bot\])
 - Bump reviewdog/action-actionlint from 1.73.2 to 1.73.4 (PR #339 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump aws-actions/configure-aws-credentials from 6.2.3 to 6.2.4 (PR #340 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump reviewdog/action-actionlint from 1.73.1 to 1.73.2 (PR #332 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump reviewdog/action-actionlint from 1.73.0 to 1.73.1 (PR #329 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump umbrelladocs/action-linkspector from 1.5.4 to 1.5.5 (PR #327 by
-  @dependabot[bot])
-- Bump docker/login-action from 4.5.1 to 4.6.0 (PR #328 by @dependabot[bot])
-- Bump docker/login-action from 4 to 4.5.1 (PR #323 by @dependabot[bot])
-- Bump actions/setup-python from 6.3.0 to 7.0.0 (PR #322 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump docker/login-action from 4.5.1 to 4.6.0 (PR #328 by @dependabot\[bot\])
+- Bump docker/login-action from 4 to 4.5.1 (PR #323 by @dependabot\[bot\])
+- Bump actions/setup-python from 6.3.0 to 7.0.0 (PR #322 by @dependabot\[bot\])
 - Bump reviewdog/action-actionlint from 1.72.0 to 1.73.0 (PR #324 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump aws-actions/configure-aws-credentials from 6.2.2 to 6.2.3 (PR #325 by
-  @dependabot[bot])
-- Bump actions/checkout from 7.0.0 to 7.0.1 (PR #326 by @dependabot[bot])
-- Bump actions/setup-python from 6 to 6.3.0 (PR #316 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump actions/checkout from 7.0.0 to 7.0.1 (PR #326 by @dependabot\[bot\])
+- Bump actions/setup-python from 6 to 6.3.0 (PR #316 by @dependabot\[bot\])
 - Bump reviewdog/action-actionlint from 1 to 1.72.0 (PR #317 by
-  @dependabot[bot])
-- Bump actions/setup-go from 6 to 7 (PR #318 by @dependabot[bot])
-- Bump actions/setup-node from 6.4.0 to 7.0.0 (PR #319 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump actions/setup-go from 6 to 7 (PR #318 by @dependabot\[bot\])
+- Bump actions/setup-node from 6.4.0 to 7.0.0 (PR #319 by @dependabot\[bot\])
 - Bump SonarSource/sonarqube-scan-action from 8.2.0 to 8.2.1 (PR #320 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump aws-actions/configure-aws-credentials from 6.2.1 to 6.2.2 (PR #314 by
-  @dependabot[bot])
-- Bump actions/setup-node from 6 to 6.4.0 (PR #315 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump actions/setup-node from 6 to 6.4.0 (PR #315 by @dependabot\[bot\])
 - Bump stefanzweifel/git-auto-commit-action from 7.1.0 to 7.2.0 (PR #310 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump DavidAnson/markdownlint-cli2-action from 23 to 24 (PR #311 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump aws-actions/configure-aws-credentials from 6 to 6.2.1 (PR #312 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump golangci/golangci-lint-action from 9.2.1 to 9.3.0 (PR #313 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump golangci/golangci-lint-action from 9 to 9.2.1 (PR #307 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump stefanzweifel/git-auto-commit-action from 7 to 7.1.0 (PR #308 by
-  @dependabot[bot])
-- Bump actions/cache from 5.0.5 to 6.1.0 (PR #309 by @dependabot[bot])
-- Bump actions/cache from 5 to 5.0.5 (PR #305 by @dependabot[bot])
-- Bump actions/checkout from 6.0.3 to 7.0.0 (PR #306 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump actions/cache from 5.0.5 to 6.1.0 (PR #309 by @dependabot\[bot\])
+- Bump actions/cache from 5 to 5.0.5 (PR #305 by @dependabot\[bot\])
+- Bump actions/checkout from 6.0.3 to 7.0.0 (PR #306 by @dependabot\[bot\])
 - Bump SonarSource/sonarqube-scan-action from 8.1.0 to 8.2.0 (PR #302 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump umbrelladocs/action-linkspector from 1.5.2 to 1.5.4 (PR #303 by
-  @dependabot[bot])
-- Bump actions/checkout from 6.0.2 to 6.0.3 (PR #301 by @dependabot[bot])
-- Bump actions/checkout from 6 to 6.0.2 (PR #298 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump actions/checkout from 6.0.2 to 6.0.3 (PR #301 by @dependabot\[bot\])
+- Bump actions/checkout from 6 to 6.0.2 (PR #298 by @dependabot\[bot\])
 - Bump umbrelladocs/action-linkspector from 1.4.1 to 1.5.2 (PR #297 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump umbrelladocs/action-linkspector from 1 to 1.5.1 (PR #295 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump SonarSource/sonarqube-scan-action from 8.0.0 to 8.1.0 (PR #293 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump aquasecurity/trivy-action from 0.35.0 to 0.36.0 (PR #291 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump reproducible-containers/buildkit-cache-dance from 3.3.2 to 3.4.0 (PR #290
-  by @dependabot[bot])
-- Bump actions/add-to-project from 1.0.2 to 2.0.0 (PR #288 by @dependabot[bot])
+  by @dependabot\[bot\])
+- Bump actions/add-to-project from 1.0.2 to 2.0.0 (PR #288 by
+  @dependabot\[bot\])
 - Bump SonarSource/sonarqube-scan-action from 7.1.0 to 8.0.0 (PR #289 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump aquasecurity/trivy-action from 0.35.0 to 0.36.0 (PR #285 by
-  @dependabot[bot])
-- Bump actions/github-script from 8 to 9 (PR #283 by @dependabot[bot])
-- Bump oras-project/setup-oras from 1 to 2 (PR #280 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump actions/github-script from 8 to 9 (PR #283 by @dependabot\[bot\])
+- Bump oras-project/setup-oras from 1 to 2 (PR #280 by @dependabot\[bot\])
 - Bump SonarSource/sonarqube-scan-action from 7.0.0 to 7.1.0 (PR #279 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump stefanzweifel/git-auto-commit-action from 5 to 7 (PR #273 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump DavidAnson/markdownlint-cli2-action from 22 to 23 (PR #275 by
-  @dependabot[bot])
-- Bump actions/download-artifact from 4 to 8 (PR #274 by @dependabot[bot])
-- Bump actions/github-script from 7 to 8 (PR #276 by @dependabot[bot])
-- Support dvc[s3]==3.67.0 (PR #277 by @chicco785)
-- Bump EndBug/add-and-commit from 9 to 10 (PR #264 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump actions/download-artifact from 4 to 8 (PR #274 by @dependabot\[bot\])
+- Bump actions/github-script from 7 to 8 (PR #276 by @dependabot\[bot\])
+- Support dvc\[s3\]==3.67.0 (PR #277 by @chicco785)
+- Bump EndBug/add-and-commit from 9 to 10 (PR #264 by @dependabot\[bot\])
 - Bump dawidd6/action-download-artifact from 18 to 19 (PR #265 by
-  @dependabot[bot])
-- Bump actions/create-github-app-token from 2 to 3 (PR #261 by @dependabot[bot])
-- Bump dorny/paths-filter from 3 to 4 (PR #259 by @dependabot[bot])
-- Bump docker/login-action from 3 to 4 (PR #262 by @dependabot[bot])
-- Bump mikepenz/action-gh-release from 1 to 2 (PR #260 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump actions/create-github-app-token from 2 to 3 (PR #261 by
+  @dependabot\[bot\])
+- Bump dorny/paths-filter from 3 to 4 (PR #259 by @dependabot\[bot\])
+- Bump docker/login-action from 3 to 4 (PR #262 by @dependabot\[bot\])
+- Bump mikepenz/action-gh-release from 1 to 2 (PR #260 by @dependabot\[bot\])
 - Bump dawidd6/action-download-artifact from 16 to 18 (PR #263 by
-  @dependabot[bot])
-- Bump docker/setup-qemu-action from 3 to 4 (PR #255 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump docker/setup-qemu-action from 3 to 4 (PR #255 by @dependabot\[bot\])
 - Bump aquasecurity/trivy-action from 0.34.0 to 0.35.0 (PR #257 by
-  @dependabot[bot])
-- Bump docker/metadata-action from 5 to 6 (PR #256 by @dependabot[bot])
-- Bump docker/build-push-action from 6 to 7 (PR #254 by @dependabot[bot])
-- Bump docker/setup-buildx-action from 3 to 4 (PR #258 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump docker/metadata-action from 5 to 6 (PR #256 by @dependabot\[bot\])
+- Bump docker/build-push-action from 6 to 7 (PR #254 by @dependabot\[bot\])
+- Bump docker/setup-buildx-action from 3 to 4 (PR #258 by @dependabot\[bot\])
 - Bump aquasecurity/trivy-action from 0.33.1 to 0.34.0 (PR #247 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump reproducible-containers/buildkit-cache-dance from 3.3.1 to 3.3.2 (PR #252
-  by @dependabot[bot])
+  by @dependabot\[bot\])
 - Bump dawidd6/action-download-artifact from 15 to 16 (PR #251 by
-  @dependabot[bot])
-- Bump actions/upload-artifact from 6 to 7 (PR #253 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump actions/upload-artifact from 6 to 7 (PR #253 by @dependabot\[bot\])
 - Bump dawidd6/action-download-artifact from 14 to 15 (PR #250 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump aquasecurity/trivy-action from 0.33.1 to 0.34.0 in /.github/workflows (PR
-  #249 by @dependabot[bot])
-- Bump actions/cache from 4 to 5 (PR #248 by @dependabot[bot])
+  #249 by @dependabot\[bot\])
+- Bump actions/cache from 4 to 5 (PR #248 by @dependabot\[bot\])
 - Bump reproducible-containers/buildkit-cache-dance from 3.3.0 to 3.3.1 (PR #244
-  by @dependabot[bot])
+  by @dependabot\[bot\])
 - Bump WyriHaximus/github-action-get-previous-tag from 1 to 2 (PR #245 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump aws-actions/configure-aws-credentials from 5 to 6 (PR #243 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump dawidd6/action-download-artifact from 12 to 14 (PR #241 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump dawidd6/action-download-artifact from 11 to 12 (PR #227 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump SonarSource/sonarqube-scan-action from 6.0.0 to 7.0.0 (PR #225 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump DavidAnson/markdownlint-cli2-action from 21 to 22 (PR #223 by
-  @dependabot[bot])
-- Bump actions/upload-artifact from 5 to 6 (PR #226 by @dependabot[bot])
-- Bump actions/cache from 4 to 5 (PR #224 by @dependabot[bot])
-- Bump actions/checkout from 5 to 6 (PR #219 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump actions/upload-artifact from 5 to 6 (PR #226 by @dependabot\[bot\])
+- Bump actions/cache from 4 to 5 (PR #224 by @dependabot\[bot\])
+- Bump actions/checkout from 5 to 6 (PR #219 by @dependabot\[bot\])
 - Bump DavidAnson/markdownlint-cli2-action from 20 to 21 (PR #218 by
-  @dependabot[bot])
-- Bump golangci/golangci-lint-action from 8 to 9 (PR #217 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump golangci/golangci-lint-action from 8 to 9 (PR #217 by @dependabot\[bot\])
 - Bump mikepenz/release-changelog-builder-action from 5 to 6 (PR #216 by
-  @dependabot[bot])
-- Bump actions/upload-artifact from 4 to 5 (PR #214 by @dependabot[bot])
-- Bump apache/skywalking-eyes from 0.7.0 to 0.8.0 (PR #212 by @dependabot[bot])
-- Bump actions/setup-node from 5 to 6 (PR #213 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump actions/upload-artifact from 4 to 5 (PR #214 by @dependabot\[bot\])
+- Bump apache/skywalking-eyes from 0.7.0 to 0.8.0 (PR #212 by
+  @dependabot\[bot\])
+- Bump actions/setup-node from 5 to 6 (PR #213 by @dependabot\[bot\])
 - Bump stefanzweifel/git-auto-commit-action from 6 to 7 (PR #210 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump SonarSource/sonarqube-scan-action from 5.3.1 to 6.0.0 (PR #203 by
-  @dependabot[bot])
-- Bump actions/setup-python from 5 to 6 (PR #198 by @dependabot[bot])
-- Bump actions/setup-go from 5 to 6 (PR #200 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump actions/setup-python from 5 to 6 (PR #198 by @dependabot\[bot\])
+- Bump actions/setup-go from 5 to 6 (PR #200 by @dependabot\[bot\])
 - Bump aws-actions/configure-aws-credentials from 4 to 5 (PR #197 by
-  @dependabot[bot])
-- Bump actions/github-script from 7 to 8 (PR #196 by @dependabot[bot])
-- Bump actions/setup-node from 4 to 5 (PR #199 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump actions/github-script from 7 to 8 (PR #196 by @dependabot\[bot\])
+- Bump actions/setup-node from 4 to 5 (PR #199 by @dependabot\[bot\])
 - Bump SonarSource/sonarqube-scan-action from 5.3.0 to 5.3.1 (PR #191 by
-  @dependabot[bot])
-- Bump actions/checkout from 4 to 5 (PR #189 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump actions/checkout from 4 to 5 (PR #189 by @dependabot\[bot\])
 - Bump SonarSource/sonarqube-scan-action from 5.2.0 to 5.3.0 (PR #188 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump reproducible-containers/buildkit-cache-dance from 3.2.0 to 3.3.0 (PR #186
-  by @dependabot[bot])
+  by @dependabot\[bot\])
 - Bump stefanzweifel/git-auto-commit-action from 5 to 6 (PR #182 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump dawidd6/action-download-artifact from 10 to 11 (PR #183 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump dawidd6/action-download-artifact from 9 to 10 (PR #180 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump fjogeleit/yaml-update-action from 0.16.0 to 0.16.1 (PR #177 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump DavidAnson/markdownlint-cli2-action from 19 to 20 (PR #176 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump SonarSource/sonarqube-scan-action from 5.1.0 to 5.2.0 (PR #175 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump reproducible-containers/buildkit-cache-dance from 3.1.2 to 3.2.0 (PR #172
-  by @dependabot[bot])
-- Bump golangci/golangci-lint-action from 7 to 8 (PR #173 by @dependabot[bot])
-- Bump golangci/golangci-lint-action from 6 to 7 (PR #167 by @dependabot[bot])
+  by @dependabot\[bot\])
+- Bump golangci/golangci-lint-action from 7 to 8 (PR #173 by @dependabot\[bot\])
+- Bump golangci/golangci-lint-action from 6 to 7 (PR #167 by @dependabot\[bot\])
 - Bump SonarSource/sonarqube-scan-action from 5.0.0 to 5.1.0 (PR #168 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump dawidd6/action-download-artifact from 8 to 9 (PR #164 by
-  @dependabot[bot])
-- Bump apache/skywalking-eyes from 0.6.0 to 0.7.0 (PR #161 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump apache/skywalking-eyes from 0.6.0 to 0.7.0 (PR #161 by
+  @dependabot\[bot\])
 - Bump SonarSource/sonarqube-scan-action from 4.2.1 to 5.0.0 (PR #162 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump dawidd6/action-download-artifact from 7 to 8 (PR #158 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - golang and docker workflows: Update trivy configuration to last github action
   version (PR #140 by @chicco785)
 - Use SonarSource/sonarqube-scan-action (PR #153 by @chicco785)
 - Bump DavidAnson/markdownlint-cli2-action from 18 to 19 (PR #152 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump fjogeleit/yaml-update-action from 0.15.0 to 0.16.0 (PR #151 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump dawidd6/action-download-artifact from 6 to 7 (PR #143 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump DavidAnson/markdownlint-cli2-action from 17 to 18 (PR #141 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump DavidAnson/markdownlint-cli2-action from 16 to 17 (PR #134 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump mikepenz/release-changelog-builder-action from 4 to 5 (PR #132 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump reproducible-containers/buildkit-cache-dance from 3.1.1 to 3.1.2 (PR #129
-  by @dependabot[bot])
-- Bump docker/build-push-action from 5 to 6 (PR #125 by @dependabot[bot])
-- Bump actions/add-to-project from 1.0.1 to 1.0.2 (PR #127 by @dependabot[bot])
+  by @dependabot\[bot\])
+- Bump docker/build-push-action from 5 to 6 (PR #125 by @dependabot\[bot\])
+- Bump actions/add-to-project from 1.0.1 to 1.0.2 (PR #127 by
+  @dependabot\[bot\])
 - Bump reproducible-containers/buildkit-cache-dance from 3.1.0 to 3.1.1 (PR #128
-  by @dependabot[bot])
+  by @dependabot\[bot\])
 - Bump dawidd6/action-download-artifact from 5 to 6 (PR #126 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump dawidd6/action-download-artifact from 4 to 5 (PR #123 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump dawidd6/action-download-artifact from 3 to 4 (PR #122 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 - Bump fjogeleit/yaml-update-action from 0.14.0 to 1 (PR #118 by
-  @dependabot[bot])
-- Bump golangci/golangci-lint-action from 5 to 6 (PR #117 by @dependabot[bot])
-- Bump golangci/golangci-lint-action from 4 to 5 (PR #110 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump golangci/golangci-lint-action from 5 to 6 (PR #117 by @dependabot\[bot\])
+- Bump golangci/golangci-lint-action from 4 to 5 (PR #110 by @dependabot\[bot\])
 - Bump mikepenz/action-gh-release from 0.2.0.pre.a03 to 1 (PR #106 by
-  @dependabot[bot])
-- Bump actions/add-to-project from 1.0.0 to 1.0.1 (PR #107 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump actions/add-to-project from 1.0.0 to 1.0.1 (PR #107 by
+  @dependabot\[bot\])
 - Bump DavidAnson/markdownlint-cli2-action from 15 to 16 (PR #105 by
-  @dependabot[bot])
-- Bump apache/skywalking-eyes from 0.5.0 to 0.6.0 (PR #104 by @dependabot[bot])
-- Bump actions/add-to-project from 0.6.0 to 1.0.0 (PR #103 by @dependabot[bot])
-- Bump actions/add-to-project from 0.5.0 to 0.6.0 (PR #97 by @dependabot[bot])
-- Bump golangci/golangci-lint-action from 3 to 4 (PR #91 by @dependabot[bot])
-- Bump EndBug/add-and-commit from 4 to 9 (PR #93 by @dependabot[bot])
-- Bump dawidd6/action-download-artifact from 2 to 3 (PR #94 by @dependabot[bot])
+  @dependabot\[bot\])
+- Bump apache/skywalking-eyes from 0.5.0 to 0.6.0 (PR #104 by
+  @dependabot\[bot\])
+- Bump actions/add-to-project from 0.6.0 to 1.0.0 (PR #103 by
+  @dependabot\[bot\])
+- Bump actions/add-to-project from 0.5.0 to 0.6.0 (PR #97 by @dependabot\[bot\])
+- Bump golangci/golangci-lint-action from 3 to 4 (PR #91 by @dependabot\[bot\])
+- Bump EndBug/add-and-commit from 4 to 9 (PR #93 by @dependabot\[bot\])
+- Bump dawidd6/action-download-artifact from 2 to 3 (PR #94 by
+  @dependabot\[bot\])
 - Bump stefanzweifel/git-auto-commit-action from 4 to 5 (PR #92 by
-  @dependabot[bot])
+  @dependabot\[bot\])
 
 ### Refactoring
 
@@ -459,8 +475,8 @@
 
 ### Dependencies
 
-- Bump actions/setup-go from 4 to 5 (PR #86 by @dependabot[bot])
-- Bump actions/upload-artifact from 3 to 4 (PR #82 by @dependabot[bot])
+- Bump actions/setup-go from 4 to 5 (PR #86 by @dependabot\[bot\])
+- Bump actions/upload-artifact from 3 to 4 (PR #82 by @dependabot\[bot\])
 
 ### Refactoring
 
