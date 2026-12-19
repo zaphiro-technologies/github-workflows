@@ -1,6 +1,6 @@
 # GitHub Workflows Release Notes
 
-## 1.0.1-dev - 2026-12-12
+## 1.0.1-dev - 2026-12-19
 
 ### Features
 
@@ -14,9 +14,13 @@
 
 ### Dependencies
 
-- Bump actions/setup-node from 7.1.0 to 7.2.0 (PR #383 by @dependabot\[bot\])
+- Bump reviewdog/action-actionlint from 1.85.0 to 1.85.1 (PR #385 by
+  @dependabot\[bot\])
+- Bump stefanzweifel/git-auto-commit-action from 7.2.1 to 7.3.1 (PR #384 by
+  @dependabot\[bot\])
 - Bump reviewdog/action-actionlint from 1.84.1 to 1.85.0 (PR #382 by
   @dependabot\[bot\])
+- Bump actions/setup-node from 7.1.0 to 7.2.0 (PR #383 by @dependabot\[bot\])
 - Bump aws-actions/configure-aws-credentials from 6.3.0 to 6.3.2 (PR #380 by
   @dependabot\[bot\])
 - Bump SonarSource/sonarqube-scan-action from 8.5.0 to 8.5.1 (PR #379 by
