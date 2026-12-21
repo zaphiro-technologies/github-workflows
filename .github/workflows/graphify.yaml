@@ -69,15 +69,28 @@ jobs:
           token: ${{ steps.generate-token.outputs.token }}
           fetch-depth: 0
 
-      # A Graphify commit triggers another synchronize event.
-      - name: Check for Graphify-generated commit
+      # Only update a pre-existing graph; initialization is managed by the caller.
+      - name: Check whether Graphify update is needed
         id: guard
         shell: bash
         run: |
           if git log -1 --pretty=%B | grep -Fq '[graphify skip]'; then
             echo "Graphify-generated commit detected. Skipping."
             echo "skip=true" >> "$GITHUB_OUTPUT"
+          elif [[ ! -e "${GRAPHIFY_OUT}/graph.json" && ! -e "${GRAPHIFY_OUT}/manifest.json" ]]; then
+            echo "::notice::Graphify is not initialized. Commit ${GRAPHIFY_OUT}/graph.json and ${GRAPHIFY_OUT}/manifest.json to enable updates."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
           else
+            test -f "${GRAPHIFY_OUT}/graph.json" || {
+              echo "::error::${GRAPHIFY_OUT}/graph.json does not exist"
+              exit 1
+            }
+
+            test -f "${GRAPHIFY_OUT}/manifest.json" || {
+              echo "::error::${GRAPHIFY_OUT}/manifest.json does not exist"
+              exit 1
+            }
+
             echo "skip=false" >> "$GITHUB_OUTPUT"
           fi
 
@@ -93,20 +106,6 @@ jobs:
         env:
           PIPX_DEFAULT_PYTHON: ${{ steps.setup-python.outputs.python-path }}
         run: pipx install "graphifyy==${GRAPHIFY_VERSION}"
-
-      - name: Verify Graphify graph
-        if: steps.guard.outputs.skip != 'true'
-        shell: bash
-        run: |
-          test -f "${GRAPHIFY_OUT}/graph.json" || {
-            echo "::error::${GRAPHIFY_OUT}/graph.json does not exist"
-            exit 1
-          }
-
-          test -f "${GRAPHIFY_OUT}/manifest.json" || {
-            echo "::error::${GRAPHIFY_OUT}/manifest.json does not exist"
-            exit 1
-          }
 
       - name: Save Graphify outputs
         if: steps.guard.outputs.skip != 'true'
