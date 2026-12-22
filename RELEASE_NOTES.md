@@ -1,6 +1,6 @@
 # GitHub Workflows Release Notes
 
-## 1.0.1-dev - 2026-12-19
+## 1.0.1-dev - 2026-12-22
 
 ### Features
 
@@ -8,15 +8,17 @@
 
 ### Bug Fixes
 
+- fix(ci): skip Graphify updates in uninitialized repositories (PR #386 by
+  @chicco785)
 - Fix same-runner Go benchmarks and throughput alerts (PR #365 by @tejo)
 - release-notes: fix next release tag generation for the note (PR #366 by
   @chicco785)
 
 ### Dependencies
 
-- Bump reviewdog/action-actionlint from 1.85.0 to 1.85.1 (PR #385 by
-  @dependabot\[bot\])
 - Bump stefanzweifel/git-auto-commit-action from 7.2.1 to 7.3.1 (PR #384 by
+  @dependabot\[bot\])
+- Bump reviewdog/action-actionlint from 1.85.0 to 1.85.1 (PR #385 by
   @dependabot\[bot\])
 - Bump reviewdog/action-actionlint from 1.84.1 to 1.85.0 (PR #382 by
   @dependabot\[bot\])
