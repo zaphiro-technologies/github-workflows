@@ -15,6 +15,7 @@
 name: Test OpenAI WIF
 
 on:
+  pull_request:
   workflow_dispatch:
 
 permissions:
