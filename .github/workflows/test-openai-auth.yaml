@@ -1,0 +1,65 @@
+name: Test OpenAI WIF
+
+on:
+  workflow_dispatch:
+
+permissions:
+  id-token: write
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    env:
+      OPENAI_WIF_AUDIENCE: ${{ secrets.OPENAI_WIF_AUDIENCE }}
+      OPENAI_IDENTITY_PROVIDER_ID: ${{ secrets.OPENAI_IDENTITY_PROVIDER_ID }}
+      OPENAI_SERVICE_ACCOUNT_ID: ${{ secrets.OPENAI_SERVICE_ACCOUNT_ID }}
+
+    steps:
+      - name: Install OpenAI SDK
+        run: pip install --upgrade openai
+
+      - name: Test OpenAI authentication
+        run: |
+          python <<'PY'
+          import os
+          import json
+          import urllib.parse
+          import urllib.request
+          from openai import OpenAI
+
+          def get_token():
+              audience = urllib.parse.quote(
+                  os.environ["OPENAI_WIF_AUDIENCE"], safe=""
+              )
+              url = os.environ["ACTIONS_ID_TOKEN_REQUEST_URL"]
+              request = urllib.request.Request(
+                  f"{url}&audience={audience}",
+                  headers={
+                      "Authorization": "Bearer " +
+                      os.environ["ACTIONS_ID_TOKEN_REQUEST_TOKEN"]
+                  }
+              )
+              with urllib.request.urlopen(request) as response:
+                  return json.load(response)["value"]
+
+          client = OpenAI(
+              workload_identity={
+                  "identity_provider_id": os.environ["OPENAI_IDENTITY_PROVIDER_ID"],
+                  "service_account_id": os.environ["OPENAI_SERVICE_ACCOUNT_ID"],
+                  "provider": {
+                      "token_type": "jwt",
+                      "get_token": get_token,
+                  },
+              }
+          )
+
+          response = client.responses.create(
+              model="gpt-6.1-terra",
+              input="Reply with OK only."
+          )
+
+          print(response.output_text)
+          print("OpenAI WIF authentication successful.")
+          PY
