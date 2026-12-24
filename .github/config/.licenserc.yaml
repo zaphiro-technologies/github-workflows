@@ -8,6 +8,9 @@ header:
 
   paths-ignore:
     - ".github/config"
+    - ".github/aw"
+    # Compiler output: adding headers would invalidate reproducibility.
+    - ".github/workflows/*.lock.yml"
     - "**/*.{md,MD}"
     - "LICENSE"
     - "NOTICE"

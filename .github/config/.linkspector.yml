@@ -1,6 +1,9 @@
 # https://github.com/UmbrellaDocs/linkspector?tab=readme-ov-file#configuration
 dirs:
   - .
+  # Glob discovery skips dot-directories unless they are named explicitly.
+  - .github/aw
+  - .github/workflows
 useGitIgnore: true
 aliveStatusCodes:
   - 200

@@ -12,7 +12,8 @@
         "allowed_elements": [
             "a",
             "img",
-            "br"
+            "br",
+            "issue-context"
         ]
     },
     "MD014": false,
