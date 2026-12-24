@@ -47,11 +47,13 @@ concurrency:
 
 jobs:
   analyze:
+    # Freeze the successful smoke test to its verified revision; later pushes skip.
     # Temporary smoke test: only this same-repository PR and its reviewed author.
     # codex-action also checks that the triggering actor has repository write access.
     if: >-
       github.repository == 'zaphiro-technologies/github-workflows' &&
       github.event.pull_request.number == 336 &&
+      github.event.pull_request.head.sha == '7cdaf36fd9db4f69a3723b23aff6a440137543ae' &&
       github.event.pull_request.head.repo.full_name == github.repository &&
       github.event.pull_request.head.ref == '331-feature-automated-triage-of-issues' &&
       github.event.pull_request.draft == false &&
