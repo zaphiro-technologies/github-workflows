@@ -47,7 +47,7 @@ concurrency:
 
 jobs:
   analyze:
-    # Temporary smoke test: only this same-repository PR and trusted authors.
+    # Temporary smoke test: only this same-repository PR and its reviewed author.
     # codex-action also checks that the triggering actor has repository write access.
     if: >-
       github.repository == 'zaphiro-technologies/github-workflows' &&
@@ -55,7 +55,7 @@ jobs:
       github.event.pull_request.head.repo.full_name == github.repository &&
       github.event.pull_request.head.ref == '331-feature-automated-triage-of-issues' &&
       github.event.pull_request.draft == false &&
-      contains(fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'), github.event.pull_request.author_association) &&
+      github.event.pull_request.user.id == 128388022 &&
       !endsWith(github.actor, '[bot]')
     runs-on: ubuntu-24.04
     timeout-minutes: 10
