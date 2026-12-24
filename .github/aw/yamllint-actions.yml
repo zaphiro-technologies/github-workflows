@@ -1,0 +1,26 @@
+# Structural YAML checks supplement actionlint's GitHub Actions schema checks.
+# No path/message exclusions. GitHub's YAML dialect accepts `on` as a key;
+# generic YAML 1.1 truthiness and 80-column prose style are not its contract.
+# Compiler metadata, JSON payloads and scripts legitimately contain long lines.
+rules:
+  anchors: enable
+  braces: enable
+  brackets: enable
+  colons: enable
+  commas: enable
+  empty-values:
+    forbid-in-block-mappings: true
+    forbid-in-block-sequences: true
+    forbid-in-flow-mappings: true
+  hyphens: enable
+  indentation:
+    indent-sequences: true
+    spaces: 2
+  key-duplicates: enable
+  new-line-at-end-of-file: enable
+  new-lines:
+    type: unix
+  octal-values:
+    forbid-explicit-octal: true
+    forbid-implicit-octal: true
+  trailing-spaces: enable
