@@ -9,6 +9,8 @@ header:
   paths-ignore:
     - ".github/config"
     - ".github/aw"
+    # Compiler output: adding headers would invalidate reproducibility.
+    - ".github/workflows/*.lock.yml"
     - "**/*.{md,MD}"
     - "LICENSE"
     - "NOTICE"
@@ -16,10 +18,9 @@ header:
 
   comment: on-failure
 
-# If you don't want to check dependencies' license compatibility, remove the following part
-dependency:
-  files:
-    - pom.xml # If this is a maven project.
-    - Cargo.toml # If this is a rust project.
-    - package.json # If this is a npm project.
-    - go.mod # If this is a Go project.
+# This workflow/configuration repository has no application dependency manifests.
+# Do not copy the template's pom.xml/Cargo.toml/package.json/go.mod examples here:
+# The dependency checker treats each configured path as a required input.
+# If a manifest is introduced, configure its real path for the selected checker
+# (license-checker v1 resolves dependency.files from the checkout root).
+# The reusable license workflow retains its conditional dependency checks.
