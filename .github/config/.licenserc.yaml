@@ -17,10 +17,3 @@ header:
     - ".*"
 
   comment: on-failure
-
-# This workflow/configuration repository has no application dependency manifests.
-# Do not copy the template's pom.xml/Cargo.toml/package.json/go.mod examples here:
-# The dependency checker treats each configured path as a required input.
-# If a manifest is introduced, configure its real path for the selected checker
-# (license-checker v1 resolves dependency.files from the checkout root).
-# The reusable license workflow retains its conditional dependency checks.
