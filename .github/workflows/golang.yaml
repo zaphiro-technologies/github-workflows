@@ -126,7 +126,7 @@ jobs:
           go install github.com/segmentio/golines@latest
           golines . -w
       - name: golangci-lint
-        uses: golangci/golangci-lint-action@v9.3.0
+        uses: golangci/golangci-lint-action@v10.0.0
         with:
           args: --fix
           version: latest
