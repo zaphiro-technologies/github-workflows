@@ -16,9 +16,11 @@
 
 ### Dependencies
 
+- Bump reviewdog/action-actionlint from 1.85.1 to 1.85.3 (PR #389 by
+  @dependabot\[bot\])
 - Bump golangci/golangci-lint-action from 9.3.0 to 10.0.0 (PR #390 by
   @dependabot\[bot\])
-- Bump reviewdog/action-actionlint from 1.85.1 to 1.85.3 (PR #389 by
+- Bump SonarSource/sonarqube-scan-action from 8.5.1 to 9.0.0 (PR #388 by
   @dependabot\[bot\])
 - Bump stefanzweifel/git-auto-commit-action from 7.2.1 to 7.3.1 (PR #384 by
   @dependabot\[bot\])
