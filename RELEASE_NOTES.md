@@ -1,6 +1,6 @@
 # GitHub Workflows Release Notes
 
-## 1.0.1-dev - 2026-12-22
+## 1.0.1-dev - 2026-12-26
 
 ### Features
 
@@ -16,6 +16,10 @@
 
 ### Dependencies
 
+- Bump golangci/golangci-lint-action from 9.3.0 to 10.0.0 (PR #390 by
+  @dependabot\[bot\])
+- Bump reviewdog/action-actionlint from 1.85.1 to 1.85.3 (PR #389 by
+  @dependabot\[bot\])
 - Bump stefanzweifel/git-auto-commit-action from 7.2.1 to 7.3.1 (PR #384 by
   @dependabot\[bot\])
 - Bump reviewdog/action-actionlint from 1.85.0 to 1.85.1 (PR #385 by
